@@ -1,0 +1,1 @@
+Éste es el lugar en el que iremos escribiendo, juntando, ordenando, toda la información que vayamos creando para el uso de MK2.
